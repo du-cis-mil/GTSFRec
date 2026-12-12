@@ -28,12 +28,13 @@ The experiments were run with Python 3.12, PyTorch 2.6, NumPy 1.26 and pandas 2.
 
 ## Data
 
-The experiments use MovieLens-1M and four Amazon 2014 categories (Beauty, Sports and Outdoors,
+The experiments use MovieLens-1M and three Amazon 2014 categories (Beauty, 
 Toys and Games, Video Games). The source datasets are distributed by their respective providers.
 Place one interaction file per dataset under `data/`:
 
 ```
 data/
+└── ml-1m/
 └── amazon-2014/
     ├── beauty/data.csv
     ├── toys/data.csv
