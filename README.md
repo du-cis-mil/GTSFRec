@@ -64,8 +64,4 @@ python main.py --dataset "amazon-2014/${ds}" --seed "$seed" --weight_decay 1e-4 
 | `models/fusion.py` | Score fusion MLP and view-level consistency loss |
 | `trainer.py` | Training, early stopping and evaluation |
 
-## Citation and license
-
-See `CITATION.cff` for citation details and `LICENSE` for the license terms.
-
 
